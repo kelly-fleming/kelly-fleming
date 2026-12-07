@@ -16,12 +16,12 @@ A security-focused MCP server demonstrating AI-driven operations across simulate
 **[RAG Reliability Lab](https://github.com/kelly-fleming/rag-reliability-lab)**  
 *Python | FastAPI | Information Retrieval | AI Evaluation*
 
-A reproducible environment for evaluating retrieval quality in RAG systems.  Implements deterministic BM25 retrieval, independently authored relevance judgments, Precision@K, Recall@K, MRR, and shared CLI/API evaluation workflows using synthetic data.
+A reproducible environment for evaluating retrieval quality in RAG systems.  Implements deterministic BM25 and local semantic retrieval, document-vector caching, independently authored relevance judgments, Precision@K, Recall@K, MRR, and shared CLI/API evaluation workflows using synthetic data.
 
 **[Azure Secure Blueprint](https://github.com/kelly-fleming/azure-secure-blueprint)**  
 *Azure | Bicep | Infrastructure as Code | DevSecOps*
 
-A modular Azure infrastructure reference architecture demonstrating secure configuration practices for App Service and Azure Storage.  Includes automated template compilation, security validation, and regression tests that run without deploying cloud resources.
+A modular Azure infrastructure reference architecture demonstrating secure App Service and Azure Storage configurations, private networking, VNet integration, private endpoints, and private DNS.  Includes automated template compilation, security validation, and regression tests that run without deploying cloud resources.
 
 Most of my commercial SaaS development takes place in private repositories.  These public projects demonstrate selected architectural patterns, engineering practices, and technologies from my broader work.
 
