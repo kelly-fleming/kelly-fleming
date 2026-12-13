@@ -1,8 +1,8 @@
 **Engineering Executive | SaaS Founder | AI & Cloud Platform Architect**
 
-I'm a software engineering leader and hands-on architect with 15+ years of experience building commercial SaaS products, leading globally distributed engineering teams, and taking complex platforms from initial concept through production and commercial adoption.
+I’m a software engineering leader and hands-on architect with 15+ years of experience building commercial SaaS products, leading globally distributed engineering teams, and taking complex platforms from initial concept through production and commercial adoption.
 
-My work spans AI and multi-agent systems, cloud infrastructure and optimization, enterprise software architecture, security and compliance, and engineering organization development.  I enjoy working at the intersection of technical strategy, product development, and execution, building both the systems and the teams needed to deliver reliable, scalable software.
+My work spans AI and multi-agent systems, cloud infrastructure and optimization, enterprise software architecture, security and compliance, and engineering organization development.  I enjoy working at the intersection of technical strategy, product development, and execution, building both the systems and the teams needed to deliver reliable, scalable software.  I also work with Claude Code and OpenAI Codex to develop, review, and troubleshoot software and help executives turn AI generated prototypes into secure, deployable applications.
 
 ### Featured Open Source Projects
 
@@ -27,10 +27,10 @@ Most of my commercial SaaS development takes place in private repositories.  The
 
 ### Selected Projects & Ventures
 
-#### [Cirrus Nexus](https://www.cirrus-nexus.com/)
-**Co-Founder | Enterprise Cloud Optimization & Sustainability**
+#### [Cirrus Nexus](https://www.linkedin.com/company/cirrus-nexus)
+**Co-Founder & CTO/CIO | Enterprise Cloud Optimization & Sustainability**
 
-Co-founded Cirrus Nexus and built its engineering organization and cloud optimization technology, supporting enterprise customers across AWS, Azure, GCP, and hybrid environments.
+I co-founded Cirrus Nexus and built its engineering organization and cloud optimization technology, supporting enterprise customers across AWS, Azure, GCP, and hybrid environments.  This work includes TrueCarbon, a platform for cloud optimization, sustainability, governance, and agentic AI.
 
 - Led distributed engineering teams across multiple countries, overseeing architecture, development, hiring, delivery, and production operations.
 - Built SaaS platforms for cloud cost optimization, energy consumption analysis, carbon emissions intelligence, forecasting, and automated resource management.
@@ -39,9 +39,9 @@ Co-founded Cirrus Nexus and built its engineering organization and cloud optimiz
 - Established engineering practices covering CI/CD, release governance, security, scalability, and operational reliability.
 
 #### [ComplyB4](https://complyb4.com/)
-**Lead Technical Consultant | AI-Powered Compliance Automation**
+**Lead Software Architect | AI Powered Compliance Automation**
 
-Led the technical development of a commercial PCI DSS compliance automation SaaS platform from initial architecture through production deployment and customer adoption.
+I’ve led the technical development of a commercial PCI DSS compliance automation SaaS platform from initial architecture through production deployment and customer adoption.
 
 - Designed and developed the full-stack application architecture, cloud infrastructure, APIs, and security controls.
 - Implemented agentic AI workflows for evidence review, compliance analysis, requirement evaluation, and guided assessment processes.
@@ -49,14 +49,19 @@ Led the technical development of a commercial PCI DSS compliance automation SaaS
 - Incorporated evaluation, observability, and human approval mechanisms for controlled AI-assisted operations.
 
 #### [Queravo](https://queravo.com/)
-**Founder & Developer | AI-Powered Opportunity Discovery**
+**Founder & Developer | Agentic AI SaaS**
 
-Independently designed, developed, and launched Queravo, an AI-powered SaaS platform that continuously discovers, evaluates, and prioritizes opportunities against user-defined goals and preferences.
+*PHP | Python | MySQL | Azure AI Foundry | Docker | OpenAI Codex*
 
-- Built AI-driven workflows for continuous source discovery, lead qualification, fit analysis, and personalized pursuit strategy generation.
-- Developed the application across frontend, backend, AI integration, data persistence, and cloud deployment.
-- Designed recurring background workflows that incorporate user feedback to refine opportunity matching and recommendations.
-- Built Queravo to solve a real problem, and actively use it myself to discover relevant opportunities, including engineering leadership positions.
+I independently architected, developed, and deployed Queravo, an agentic AI SaaS platform that continuously discovers, evaluates, and prioritizes opportunities against user-defined objectives and preferences.
+
+- Built multi-stage agentic workflows for autonomous research, opportunity discovery, qualification, fit analysis, and personalized strategy generation.
+- Developed the full stack application, REST APIs, relational data architecture, and asynchronous processing workflows.
+- Implemented recurring background operations, contextual AI evaluation, and feedback mechanisms to refine recommendations.
+- Architected containerized Azure infrastructure with automated CI/CD, identity and access controls, and production monitoring.
+- I built Queravo to solve a problem I’ve encountered myself, and I actively use the platform to evaluate and improve its capabilities.
+
+[Visit Queravo](https://queravo.com/) | Proprietary source code
 
 #### [WO Town LLC](https://wotownllc.com/)
 **Founder | Technology Consulting & Advisory**
@@ -67,9 +72,9 @@ Independent consulting and advisory work focused on software engineering, cloud 
 
 | Area | Technologies & Capabilities |
 |---|---|
-| **AI & Agentic Systems** | Multi-agent orchestration, MCP, RAG, vector search, AI tool calling, agent evaluation, human-in-the-loop workflows |
-| **Cloud & Infrastructure** | Microsoft Azure, AWS, Google Cloud, Docker, Kubernetes, Terraform, cloud architecture, CI/CD |
-| **Software Engineering** | TypeScript, JavaScript, Python, Go, Node.js, REST APIs, Angular, React, Next.js |
+| **AI & Agentic Systems** | Multi-agent orchestration, MCP, RAG, vector search, AI tool calling, agent evaluation, human-in-the-loop workflows, Azure AI Foundry, Azure OpenAI, Claude Code, OpenAI Codex |
+| **Cloud & Infrastructure** | Microsoft Azure, AWS, Google Cloud, Docker, Kubernetes, Terraform, Bicep, Ansible, cloud architecture, CI/CD |
+| **Software Engineering** | PHP, TypeScript, JavaScript, Python, SQL, Go, Node.js, FastAPI, REST APIs, Angular, React, Next.js |
 | **Data & Storage** | MySQL, PostgreSQL, SQL Server, MongoDB, Redis, vector databases |
 | **Security & Compliance** | IAM, cloud security, SOC 2, ISO 27001, PCI DSS, secure architecture, governance |
 | **Engineering Leadership** | Team building, technical strategy, hiring and mentoring, engineering operations, product delivery |
