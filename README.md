@@ -27,10 +27,10 @@ Most of my commercial SaaS development takes place in private repositories.  The
 
 ### Selected Projects & Ventures
 
-#### [Cirrus Nexus](https://www.linkedin.com/company/cirrus-nexus)
+#### [Cirrus Nexus](https://www.linkedin.com/company/cirrus-nexus) (2017-2026)
 **Co-Founder & CTO/CIO | Enterprise Cloud Optimization & Sustainability**
 
-I co-founded Cirrus Nexus and built its engineering organization and cloud optimization technology, supporting enterprise customers across AWS, Azure, GCP, and hybrid environments.  This work includes TrueCarbon, a platform for cloud optimization, sustainability, governance, and agentic AI.
+I co-founded Cirrus Nexus and built its engineering organization and cloud optimization technology, supporting enterprise customers across AWS, Azure, GCP, and hybrid environments.  This work included TrueCarbon, a platform for cloud optimization, sustainability, governance, and agentic AI.
 
 - Led distributed engineering teams across multiple countries, overseeing architecture, development, hiring, delivery, and production operations.
 - Built SaaS platforms for cloud cost optimization, energy consumption analysis, carbon emissions intelligence, forecasting, and automated resource management.
