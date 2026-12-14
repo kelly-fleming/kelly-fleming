@@ -6,22 +6,22 @@ My work spans AI and multi-agent systems, cloud infrastructure and optimization,
 
 ### Featured Open Source Projects
 
-A selection of open-source projects demonstrating my hands-on work in AI engineering, cloud architecture, security, and developer tooling.  Each includes automated testing, CI workflows, technical documentation, and versioned releases.
+A selection of my independent open-source projects demonstrating hands-on AI engineering, secure agent architectures, cloud infrastructure, and software reliability.  Each includes automated testing, CI workflows, technical documentation, and versioned releases.
 
 **[SecureOps MCP](https://github.com/kelly-fleming/secureops-mcp)**  
-*TypeScript | Node.js | Model Context Protocol | Cloud Security*
+*TypeScript | Node.js | Model Context Protocol | SQLite | Cloud Security*
 
-A security-focused MCP server demonstrating AI-driven operations across simulated AWS, Azure, and GCP environments.  Features policy enforcement, human approval workflows, auditability, and controlled execution without requiring live cloud credentials.
+A security-focused MCP server demonstrating governed AI agent operations across simulated AWS, Azure, and GCP environments.  Implements authenticated read-only Streamable HTTP, local stdio workflows, policy enforcement, independent human approval, transactional audit logging, and controlled simulated execution.
 
 **[RAG Reliability Lab](https://github.com/kelly-fleming/rag-reliability-lab)**  
 *Python | FastAPI | Information Retrieval | AI Evaluation*
 
-A reproducible environment for evaluating retrieval quality in RAG systems.  Implements deterministic BM25 and local semantic retrieval, document-vector caching, independently authored relevance judgments, Precision@K, Recall@K, MRR, and shared CLI/API evaluation workflows using synthetic data.
+A reproducible retrieval evaluation toolkit implementing BM25, local semantic embeddings, and hybrid retrieval using Reciprocal Rank Fusion.  Includes vector caching, independently authored relevance judgments, Precision@K, Recall@K, MRR, and shared CLI/API evaluation workflows.
 
 **[Azure Secure Blueprint](https://github.com/kelly-fleming/azure-secure-blueprint)**  
 *Azure | Bicep | Infrastructure as Code | DevSecOps*
 
-A modular Azure infrastructure reference architecture demonstrating secure App Service and Azure Storage configurations, private networking, VNet integration, private endpoints, and private DNS.  Includes automated template compilation, security validation, and regression tests that run without deploying cloud resources.
+A modular Azure infrastructure reference architecture demonstrating private networking, App Service, Storage, Key Vault, managed identities, and resource-scoped RBAC.  Includes reusable Bicep modules, automated template compilation, and offline security regression tests without requiring deployed cloud resources.
 
 Most of my commercial SaaS development takes place in private repositories.  These public projects demonstrate selected architectural patterns, engineering practices, and technologies from my broader work.
 
